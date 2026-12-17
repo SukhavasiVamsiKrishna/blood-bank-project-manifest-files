@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: bank-container
-          image: 895600394624.dkr.ecr.us-east-2.amazonaws.com/blood-bank:app
+          image: 434415660202.dkr.ecr.us-east-2.amazonaws.com/bank:app
           ports:
             - containerPort: 80
           resources:
